@@ -1,6 +1,6 @@
 # utr-lm-interp
 
-Interpreting a fine-tuned UTR-LM model of 5'UTR mean ribosome load (MRL).
+Interpreting a fine-tuned UTR-LM model of 5'UTR mean ribosome load (MRL). This repo wraps functional code sourced from https://codeocean.com/capsule/4214075/tree/v1, which is a reproducible codebase from Chu et al (see full attribution at the end). Because the code-ocean example includes minimal reproducible examples and data, I preferred to download it directly instead of forking the [UTR-LM codebase](https://github.com/a96123155/UTR-LM).
 
 This repository keeps only the code needed to run and interpret the model:
 
