@@ -3,6 +3,8 @@ __pycache__/
 *.py[codz]
 *$py.class
 ./capsule-421407
+.python-version
+*.pt
 
 # C extensions
 *.so
