@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+./capsule-421407
 
 # C extensions
 *.so
